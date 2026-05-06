@@ -1,0 +1,64 @@
+<svg viewBox="0 0 360 450" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Portrait illustration">
+  <defs>
+    <linearGradient id="bgA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFB870"/>
+      <stop offset="100%" stop-color="#F58220"/>
+    </linearGradient>
+    <linearGradient id="topA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F1B3D"/>
+      <stop offset="100%" stop-color="#1F2A55"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="450" fill="url(#bgA)"/>
+
+  <!-- decorative shapes -->
+  <circle cx="60"  cy="60"  r="10" fill="#FFFFFF" opacity="0.35"/>
+  <circle cx="300" cy="100" r="14" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.45"/>
+  <circle cx="320" cy="380" r="6"  fill="#FFFFFF" opacity="0.5"/>
+
+  <!-- shoulders + top (navy blazer) -->
+  <path d="M40 450 C 70 360, 130 330, 180 330 C 230 330, 290 360, 320 450 Z" fill="url(#topA)"/>
+  <!-- collar -->
+  <path d="M150 340 L 180 360 L 210 340 L 200 380 L 180 388 L 160 380 Z" fill="#F2C9A8"/>
+  <!-- inner shirt -->
+  <path d="M168 358 L 192 358 L 188 396 L 172 396 Z" fill="#FFFFFF"/>
+
+  <!-- face -->
+  <ellipse cx="180" cy="240" rx="68" ry="82" fill="#F2C9A8"/>
+
+  <!-- neck -->
+  <rect x="160" y="320" width="40" height="20" fill="#F2C9A8"/>
+  <path d="M160 332 Q180 348 200 332 L 200 320 L 160 320 Z" fill="#D9A77F" opacity="0.4"/>
+
+  <!-- hair -->
+  <path d="M112 232 C 100 160, 144 116, 180 114 C 226 112, 264 152, 260 230 C 260 246, 252 258, 248 264 C 248 220, 230 200, 200 192 C 174 200, 154 210, 134 234 C 130 254, 122 262, 112 264 Z" fill="#1F1B2E"/>
+  <path d="M118 250 C 114 312, 130 348, 142 364 L 132 374 C 110 348, 100 308, 106 250 Z" fill="#1F1B2E"/>
+  <path d="M252 250 C 256 312, 240 348, 228 364 L 238 374 C 260 348, 270 308, 264 250 Z" fill="#1F1B2E"/>
+
+  <!-- cheek -->
+  <circle cx="146" cy="262" r="10" fill="#FFB39A" opacity="0.55"/>
+  <circle cx="214" cy="262" r="10" fill="#FFB39A" opacity="0.55"/>
+
+  <!-- glasses -->
+  <g stroke="#1F1B2E" stroke-width="2.5" fill="none">
+    <rect x="124" y="226" width="38" height="28" rx="12"/>
+    <rect x="198" y="226" width="38" height="28" rx="12"/>
+    <line x1="162" y1="240" x2="198" y2="240"/>
+  </g>
+  <ellipse cx="143" cy="240" rx="3" ry="3.6" fill="#1F1B2E"/>
+  <ellipse cx="217" cy="240" rx="3" ry="3.6" fill="#1F1B2E"/>
+
+  <!-- brows -->
+  <path d="M128 220 Q143 214 158 220" stroke="#1F1B2E" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M202 220 Q217 214 232 220" stroke="#1F1B2E" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- nose -->
+  <path d="M180 250 Q184 274 178 282 Q174 286 182 288" stroke="#C8916A" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+
+  <!-- mouth -->
+  <path d="M166 300 Q180 312 194 300" stroke="#8C2E1A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- earrings -->
+  <circle cx="115" cy="262" r="2.5" fill="#FFFFFF"/>
+  <circle cx="245" cy="262" r="2.5" fill="#FFFFFF"/>
+</svg>

@@ -1,0 +1,44 @@
+<svg viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Predictive Revenue Tool mockup">
+  <defs>
+    <linearGradient id="p2bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF512F"/>
+      <stop offset="100%" stop-color="#F09819"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#p2bg)"/>
+
+  <!-- decorative -->
+  <circle cx="60"  cy="60"  r="30" fill="#FFFFFF" opacity="0.10"/>
+  <circle cx="430" cy="300" r="50" fill="#FFFFFF" opacity="0.08"/>
+  <circle cx="380" cy="60"  r="6"  fill="#FFFFFF" opacity="0.5"/>
+
+  <!-- big number -->
+  <text x="40" y="120" fill="#FFFFFF" font-family="Sora, sans-serif" font-weight="700" font-size="44">+25%</text>
+  <text x="40" y="148" fill="#FFFFFF" opacity="0.85" font-family="Inter, sans-serif" font-size="14">Pipeline visibility uplift</text>
+
+  <!-- small floating card with line -->
+  <g>
+    <rect x="40" y="180" width="260" height="140" rx="14" fill="#FFFFFF" opacity="0.96"/>
+    <text x="56" y="206" fill="#0F1B3D" font-family="Sora, sans-serif" font-weight="700" font-size="14">Forecast vs Actual</text>
+    <line x1="56" y1="296" x2="280" y2="296" stroke="#ECEAF3"/>
+
+    <!-- baseline line -->
+    <polyline points="56,272 86,260 116,266 146,250 176,254 206,238 236,242 266,228" fill="none" stroke="#7A7E8B" stroke-width="2" stroke-dasharray="4 4"/>
+
+    <!-- predicted line -->
+    <polyline points="56,278 86,256 116,250 146,232 176,228 206,210 236,202 266,184" fill="none" stroke="#F58220" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="266" cy="184" r="4" fill="#F58220"/>
+  </g>
+
+  <!-- right card: metric stack -->
+  <g>
+    <rect x="320" y="180" width="120" height="140" rx="14" fill="#0F1B3D"/>
+    <text x="336" y="208" fill="#FFFFFF" font-family="Sora, sans-serif" font-weight="700" font-size="13">Models</text>
+    <rect x="336" y="222" width="90" height="6" rx="2" fill="#F58220"/>
+    <rect x="336" y="236" width="62" height="6" rx="2" fill="#FFFFFF" opacity="0.8"/>
+    <rect x="336" y="250" width="78" height="6" rx="2" fill="#FFFFFF" opacity="0.55"/>
+    <rect x="336" y="264" width="48" height="6" rx="2" fill="#FFFFFF" opacity="0.4"/>
+    <rect x="336" y="282" width="84" height="22" rx="6" fill="#F58220"/>
+    <text x="346" y="298" fill="#FFFFFF" font-family="Inter, sans-serif" font-weight="600" font-size="11">Run forecast</text>
+  </g>
+</svg>

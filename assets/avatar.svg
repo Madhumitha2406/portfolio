@@ -1,0 +1,90 @@
+<svg viewBox="0 0 420 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrated portrait of Madhumitha">
+  <defs>
+    <linearGradient id="bgRing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFD8BD"/>
+      <stop offset="100%" stop-color="#EFE6FF"/>
+    </linearGradient>
+    <linearGradient id="topGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F58220"/>
+      <stop offset="100%" stop-color="#E26A0F"/>
+    </linearGradient>
+    <linearGradient id="hairGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1F1B2E"/>
+      <stop offset="100%" stop-color="#332B4A"/>
+    </linearGradient>
+    <radialGradient id="cheek" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FFB39A" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFB39A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- soft circle backdrop -->
+  <circle cx="210" cy="240" r="200" fill="url(#bgRing)" opacity="0.85"/>
+  <circle cx="210" cy="240" r="160" fill="#FFFFFF" opacity="0.45"/>
+
+  <!-- decorative dots -->
+  <circle cx="60"  cy="120" r="6"  fill="#F58220"/>
+  <circle cx="370" cy="100" r="9"  fill="none" stroke="#6F4FFF" stroke-width="2"/>
+  <circle cx="380" cy="360" r="5"  fill="#6F4FFF"/>
+  <path d="M58 380 l8 -8 M62 384 l8 -8" stroke="#F58220" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- shoulders / top -->
+  <path d="M90 470 C 110 380, 170 350, 210 350 C 250 350, 310 380, 330 470 Z" fill="url(#topGrad)"/>
+  <path d="M170 360 C 175 380, 200 388, 210 388 C 220 388, 245 380, 250 360 L 250 350 L 170 350 Z" fill="#F2C9A8"/>
+
+  <!-- neck shadow -->
+  <path d="M180 360 Q210 380 240 360 L 240 348 Q210 360 180 348 Z" fill="#D9A77F" opacity="0.5"/>
+
+  <!-- face -->
+  <ellipse cx="210" cy="248" rx="78" ry="92" fill="#F2C9A8"/>
+
+  <!-- hair (long, behind face on sides) -->
+  <path d="M132 230 C 120 160, 170 110, 210 108 C 260 106, 300 150, 296 230 C 296 250, 286 264, 282 270 C 282 220, 262 198, 230 188 C 200 196, 178 204, 156 232 C 152 254, 144 264, 132 268 Z" fill="url(#hairGrad)"/>
+  <!-- side hair strands -->
+  <path d="M138 248 C 134 320, 154 360, 166 376 L 154 388 C 130 360, 118 314, 124 252 Z" fill="url(#hairGrad)"/>
+  <path d="M286 250 C 290 322, 270 362, 256 378 L 268 390 C 292 360, 304 314, 298 252 Z" fill="url(#hairGrad)"/>
+
+  <!-- bangs -->
+  <path d="M150 218 C 168 196, 196 188, 220 192 C 244 196, 268 208, 280 224 C 268 212, 244 206, 220 210 C 196 214, 172 220, 150 218 Z" fill="url(#hairGrad)"/>
+
+  <!-- ears -->
+  <ellipse cx="134" cy="252" rx="8" ry="14" fill="#F2C9A8"/>
+  <ellipse cx="286" cy="252" rx="8" ry="14" fill="#F2C9A8"/>
+
+  <!-- cheeks -->
+  <circle cx="172" cy="276" r="14" fill="url(#cheek)"/>
+  <circle cx="248" cy="276" r="14" fill="url(#cheek)"/>
+
+  <!-- glasses -->
+  <g stroke="#1F1B2E" stroke-width="3" fill="none">
+    <rect x="148" y="240" width="42" height="32" rx="14"/>
+    <rect x="230" y="240" width="42" height="32" rx="14"/>
+    <line x1="190" y1="256" x2="230" y2="256"/>
+    <line x1="148" y1="248" x2="138" y2="246"/>
+    <line x1="272" y1="248" x2="282" y2="246"/>
+  </g>
+  <rect x="150" y="242" width="38" height="28" rx="13" fill="#FFFFFF" opacity="0.20"/>
+  <rect x="232" y="242" width="38" height="28" rx="13" fill="#FFFFFF" opacity="0.20"/>
+
+  <!-- eyes -->
+  <ellipse cx="170" cy="256" rx="3.4" ry="4" fill="#1F1B2E"/>
+  <ellipse cx="252" cy="256" rx="3.4" ry="4" fill="#1F1B2E"/>
+
+  <!-- brows -->
+  <path d="M152 232 Q170 226 188 232" stroke="#1F1B2E" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M232 232 Q250 226 268 232" stroke="#1F1B2E" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- nose -->
+  <path d="M210 262 Q214 286 208 296 Q204 300 212 302" stroke="#C8916A" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- smile -->
+  <path d="M194 314 Q210 326 226 314" stroke="#8C2E1A" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M196 316 Q210 322 224 316 L 222 320 Q210 324 198 320 Z" fill="#FFFFFF" opacity="0.7"/>
+
+  <!-- earrings -->
+  <circle cx="134" cy="270" r="3" fill="#F58220"/>
+  <circle cx="286" cy="270" r="3" fill="#F58220"/>
+
+  <!-- subtle light on hair -->
+  <path d="M156 178 Q198 152 240 168" stroke="#FFFFFF" stroke-width="2" fill="none" opacity="0.25"/>
+</svg>

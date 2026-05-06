@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="/de/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="/index.html"/>
+  </url>
+  <url>
+    <loc>/de/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="/de/index.html"/>
+  </url>
+  <url><loc>/case-study/travel-retail.html</loc><xhtml:link rel="alternate" hreflang="de" href="/de/case-study/travel-retail.html"/></url>
+  <url><loc>/case-study/predictive-revenue.html</loc><xhtml:link rel="alternate" hreflang="de" href="/de/case-study/predictive-revenue.html"/></url>
+  <url><loc>/case-study/maersk-shipment.html</loc><xhtml:link rel="alternate" hreflang="de" href="/de/case-study/maersk-shipment.html"/></url>
+  <url><loc>/de/case-study/travel-retail.html</loc></url>
+  <url><loc>/de/case-study/predictive-revenue.html</loc></url>
+  <url><loc>/de/case-study/maersk-shipment.html</loc></url>
+</urlset>

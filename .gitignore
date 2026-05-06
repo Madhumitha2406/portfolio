@@ -1,0 +1,16 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Logs / temp
+*.log
+node_modules/
+dist/
+build/
+
+# Local secrets (don't commit)
+.env
+.env.local
