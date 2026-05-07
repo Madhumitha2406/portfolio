@@ -411,6 +411,9 @@ section {
 .hero__avatar {
   width: 100%;
   max-width: 420px;
+  border-radius: 24px;
+  object-fit: cover;
+  aspect-ratio: 1 / 1;
   filter: drop-shadow(0 22px 48px rgba(15, 27, 61, 0.16));
 }
 
@@ -845,16 +848,6 @@ section {
   padding: 18px 0 36px 28px;
 }
 
-.tl-item::before {
-  content: "";
-  position: absolute;
-  left: -8px; top: 24px;
-  width: 14px; height: 14px;
-  border-radius: 50%;
-  background: var(--c-orange);
-  box-shadow: 0 0 0 4px rgba(245, 130, 32, 0.20);
-}
-
 .tl-item__head {
   display: flex;
   flex-wrap: wrap;
@@ -998,11 +991,11 @@ section {
 
 .contact__grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 48px;
   align-items: start;
+  max-width: 720px;
 }
-@media (max-width: 900px) { .contact__grid { grid-template-columns: 1fr; } }
 
 .contact__copy h2 { margin-bottom: 16px; }
 .contact__copy p { color: var(--c-body); margin-bottom: 24px; max-width: 460px; }
