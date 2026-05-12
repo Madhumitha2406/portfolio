@@ -39,8 +39,8 @@
 
     <rect x="392" y="110" width="180" height="84" rx="12" fill="rgba(111,79,255,0.18)"/>
     <rect x="410" y="124" width="40"  height="6" rx="2" fill="#B7A6FF"/>
-    <text x="410" y="160" fill="#FFFFFF" font-family="Sora, sans-serif" font-weight="700" font-size="26">+18%</text>
-    <text x="410" y="178" fill="#FFFFFF" opacity="0.6" font-family="Inter, sans-serif" font-size="11">Forecast accuracy</text>
+    <text x="410" y="160" fill="#FFFFFF" font-family="Sora, sans-serif" font-weight="700" font-size="26">−40%</text>
+    <text x="410" y="178" fill="#FFFFFF" opacity="0.6" font-family="Inter, sans-serif" font-size="11">KPI inconsistencies</text>
 
     <rect x="584" y="110" width="180" height="84" rx="12" fill="rgba(46,204,113,0.18)"/>
     <rect x="602" y="124" width="40"  height="6" rx="2" fill="#84E0AC"/>

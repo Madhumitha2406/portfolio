@@ -29,7 +29,7 @@
 
     <rect x="180" y="106" width="110" height="58" rx="10" fill="rgba(111,79,255,0.20)"/>
     <rect x="188" y="116" width="40"  height="6" rx="2" fill="#B7A6FF"/>
-    <text x="188" y="148" fill="#FFFFFF" font-family="Sora, sans-serif" font-weight="700" font-size="20">+18%</text>
+    <text x="188" y="148" fill="#FFFFFF" font-family="Sora, sans-serif" font-weight="700" font-size="20">−40%</text>
 
     <rect x="300" y="106" width="120" height="58" rx="10" fill="rgba(46,204,113,0.20)"/>
     <rect x="308" y="116" width="40"  height="6" rx="2" fill="#84E0AC"/>
